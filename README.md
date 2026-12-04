@@ -1,9 +1,5 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:FFD54F,100:FF8C00&height=120&section=header)
 <div style="border:1px solid #FFB300; padding:18px; width:60%;">
-✨ <br>
-✨ <br>
-✨ <br>
-<br>
   
 ### ☀️ About Me ☀️
 
