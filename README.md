@@ -1,7 +1,11 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:FFD54F,100:FF8C00&height=120&section=header)
 <div style="border:1px solid #FFB300; padding:18px; width:60%;">
+✨ <br>
+✨ <br>
+✨ <br>
+<br>
   
-### 👾 About Me 👾  
+### ☀️ About Me ☀️
 
 Hi, I'm SeYeong Jung 정세영! 👋  
 I love coding and learning new things✨  
@@ -9,7 +13,7 @@ I love coding and learning new things✨
 </div>
 <br>
 
-### 👾 Certification 👾  
+### ☀️ Certification ☀️
 - [English] Opic(IH)
 - SQLD
 - SAP Certified - Back-End Developer - ABAP Cloud
@@ -18,7 +22,7 @@ I love coding and learning new things✨
 <br>
 
 
-### 👾 Tech Stack 👾<br>
+### ☀️ Tech Stack ☀️<br>
 **🛠️Language**
 <br>
 <img src="https://img.shields.io/badge/SQL-003B57?style=flat&logo=postgresql&logoColor=white"/>&nbsp;
@@ -67,7 +71,7 @@ I love coding and learning new things✨
 
 <br>
 
-### 👾 Tistory 👾<br>
+### ☀️ Tistory ☀️<br>
 https://r-pizzza.tistory.com/
 
 <br><br><br><br>
@@ -79,7 +83,7 @@ _______________________________________________________________ ˚₊·—̳͟͞
 
 <br><br><br>
 
-## 👾 Projects 👾<br>
+## ☀️ Projects ☀️<br>
 ## SAP
 #### 📍MAINCURE-SAP_B2B_Project
 매니큐어 회사 전반의 B2B 프로세스를 SAP로 구현하는 것을 목표로 합니다. SD, MM, PP, FI의 프로세스를 나누어 개발하였습니다.<br>
@@ -119,10 +123,10 @@ PO를 기반으로 SO → DO → GI → BI 전 과정을 **자동 생성·관리
 
 <br><br>
 
-## 👾 기타 프로젝트들 살펴보기 👾<br>
+## ☀️ 기타 프로젝트들 살펴보기 ☀️<br>
 
 <details>
-  <summary> 👾Mobile App 개발👾 </summary>
+  <summary> ☀️Mobile App 개발☀️ </summary>
   
 ## Mobile App
 #### 📍MY SNS Project
@@ -138,7 +142,7 @@ GCP로 서버를 배포해 안정적으로 운영했으며, APK 빌드로 앱을
 </details>
 
 <details>
-  <summary> 👾GAME(Python, C#) 개발👾 </summary>
+  <summary> ☀️GAME(Python, C#) 개발☀️ </summary>
   
 ## GAME
 #### 📍[DEMO] SOMEDAY
@@ -168,7 +172,7 @@ GCP로 서버를 배포해 안정적으로 운영했으며, APK 빌드로 앱을
 </details>
 
 <details>
-  <summary> 👾TRPG - Roll20 관련 프로그램👾 </summary>
+  <summary> ☀️TRPG - Roll20 관련 프로그램☀️ </summary>
 
 ## TRPG - Roll20
 #### 📍Roll20 - logcleaner (Roll20 로그 정리 프로그램)
@@ -191,7 +195,7 @@ GCP로 서버를 배포해 안정적으로 운영했으며, APK 빌드로 앱을
 
 
 <details>
-  <summary> 👾Discord 활용 개발👾 </summary>
+  <summary> ☀️Discord 활용 개발☀️ </summary>
 
 ## Discord Developer
 #### 📍Discord Auto Alarm bot (디스코드 자동 알람 봇)
