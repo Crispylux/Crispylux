@@ -1,5 +1,5 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:1F3C88,100:C0C0C0&height=200&section=header&text=Welcome!!%F0%9F%91%8B&fontSize=34&fontColor=ffffff)
-<div style="border:1px solid #C0C0C0; padding:18px; width:60%;">
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:FFD54F,100:FF8C00&height=200&section=header)
+<div style="border:1px solid #FFB300; padding:18px; width:60%;">
   
 ### 👾 About Me 👾  
 
@@ -216,4 +216,4 @@ Python(discord.py)으로 만든 디스코드 봇입니다. **Oracle Cloude** 서
 </details>
 
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:1F3C88,100:C0C0C0&height=120&section=footer)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:FFD54F,100:FF8C00&height=120&section=footer)
